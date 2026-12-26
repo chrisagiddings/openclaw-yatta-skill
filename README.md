@@ -1,5 +1,9 @@
 # Yatta! Skill for OpenClaw
 
+> **The Yatta! skill is retired.** It won't get new features, bug fixes or security updates, and anything described below as planned won't be built. The code stays here under the MIT license.
+>
+> If you stop using it, remove `YATTA_API_KEY` from your shell setup, then revoke the key in Yatta!.
+
 > Manage Yatta! tasks, projects, contexts, and productivity tracking from OpenClaw (Clawdbot/Moltbot)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
